@@ -14,7 +14,7 @@ This project began in **November 2025**, before Prusa FullSpectrum or any other 
 
 The concept draws from two sources:
 
-**Atari 800 Artifact Colors** — The Atari 800's high-resolution mode only supported two colors, but clever programmers discovered that rapid horizontal color switching created "artifact colors" through NTSC signal interference. By alternating pixels faster than the TV could resolve, they produced additional colors beyond the hardware's native palette. The colors shimmered and vibrated, but it worked. LayerWeave applies the same principle vertically: alternate colors faster than the eye resolves individual layers.
+**Atari 800 Artifact Colors** — The Atari 800's commonly used graphics mode only supported four colors per scan line, but clever programmers discovered that rapid vertically timed color switching created "artifact colors", By alternating pixels faster than the TV could resolve, they produced additional colors beyond the hardware's native palette. The colors shimmered and vibrated, but it worked. LayerWeave applies the same principle vertically: alternate colors faster than the eye resolves individual layers.
 
 **Bambu Lab's Interlaced Supports** — Bambu's slicer generates color-interlaced support structures that blend visually. Ironically, they had the capability for full interlaced color printing in their hands but never extended it to actual model geometry. LayerWeave takes that concept and runs with it.
 
@@ -25,6 +25,8 @@ The MMU3 supports 5 physical filament slots (T0-T4), but PrusaSlicer allows defi
 ### Why We Stopped
 
 Our MMU3 proved too unreliable for production use despite extensive tuning. However, many users have their MMU3 units running smoothly—if that's you, this tool may be exactly what you need.
+
+This same technique should work with the MMU2s, as well as 12 filament MMU units.
 
 ## What It Does
 
